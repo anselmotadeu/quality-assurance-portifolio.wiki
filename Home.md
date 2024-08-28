@@ -12,11 +12,11 @@ O objetivo desta Wiki é fornecer uma fonte centralizada de conhecimento para to
 
 ### Boas Práticas no Teste de Software
 
-- [**Diretrizes de Teste de Aceitação**](link-para-a-pagina-de-teste-de-aceitacao): Orientações sobre como escrever e executar testes de aceitação eficazes. **Em construção**
+- [**Diretrizes de Teste de Aceitação**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Diretrizes-de-Teste-de-Aceita%C3%A7%C3%A3o): Orientações sobre como escrever e executar testes de aceitação eficazes.
 
-- [**Melhores Práticas de Testes Automatizados**](link-para-a-pagina-de-teste-automatizado): Recomendações para criar e manter testes automatizados robustos e confiáveis. **Em construção**
+- [**Melhores Práticas de Testes Automatizados**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Melhores-Pr%C3%A1ticas-de-Testes-Automatizados): Recomendações para criar e manter testes automatizados robustos e confiáveis.
 
-- [**Testes de Regressão**](link-para-a-pagina-de-testes-de-regressao): Testes realizados para garantir que alterações recentes no código não quebraram funcionalidades existentes. **Em construção**
+- [**Testes de Regressão**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-de-Regress%C3%A3o): Testes realizados para garantir que alterações recentes no código não quebraram funcionalidades existentes.
 
 - [**Testes de Desempenho**](link-para-a-pagina-de-testes-de-desempenho): Avaliam o desempenho do sistema em condições específicas, como carga de usuários ou volume de dados e comportamento ao exceder a carga suportada. **Em construção**
 
