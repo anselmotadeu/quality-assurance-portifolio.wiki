@@ -1,11 +1,60 @@
-# Quality Assurance Portfolio
+# Bem-vindo à Wiki de Qualidade de Software
 
-Bem-vindo ao portfólio de qualidade de software! Aqui você encontrará as melhores práticas, ferramentas, e tutoriais para automação de testes utilizando **Cypress**, **Appium**, **Postman**, e muito mais.
+## Introdução
 
-## Navegue pela Wiki
-- <a href="https://github.com/anselmotadeu/quality-assurance-portfolio/wiki/Boas-pr%C3%A1ticas-de-uso-do-Cypress" target="_blank">Boas práticas de uso do Cypress</a>
-- <a href="https://github.com/anselmotadeu/quality-assurance-portfolio/wiki/Cypress-Commands" target="_blank">Cypress Commands</a>
+Esta é a Wiki oficial da equipe de Qualidade de Software. Aqui você encontrará informações, diretrizes e recursos relacionados à prática de garantia de qualidade e teste de software.
 
+## Objetivo
+
+O objetivo desta Wiki é fornecer uma fonte centralizada de conhecimento para toda a equipe de Qualidade de Software. Queremos promover boas práticas, compartilhar experiências e oferecer suporte para melhorar a qualidade dos nossos produtos de software.
+
+## Conteúdo
+
+### Boas Práticas no Teste de Software
+
+- [**Diretrizes de Teste de Aceitação**](link-para-a-pagina-de-teste-de-aceitacao): Orientações sobre como escrever e executar testes de aceitação eficazes. **Em construção**
+
+- [**Melhores Práticas de Testes Automatizados**](link-para-a-pagina-de-teste-automatizado): Recomendações para criar e manter testes automatizados robustos e confiáveis. **Em construção**
+
+- [**Testes de Regressão**](link-para-a-pagina-de-testes-de-regressao): Testes realizados para garantir que alterações recentes no código não quebraram funcionalidades existentes. **Em construção**
+
+- [**Testes de Desempenho**](link-para-a-pagina-de-testes-de-desempenho): Avaliam o desempenho do sistema em condições específicas, como carga de usuários ou volume de dados e comportamento ao exceder a carga suportada. **Em construção**
+
+- [**Testes de Segurança**](link-para-a-pagina-de-testes-de-seguranca): Identificam vulnerabilidades e garantem que o sistema esteja protegido contra ameaças externas. **Em construção**
+
+- [**Testes de Usabilidade**](link-para-a-pagina-de-testes-de-usabilidade): Avaliam a facilidade de uso e a experiência do usuário do sistema. **Em construção**
+
+- [**Testes de Acessibilidade**](link-para-a-pagina-de-testes-de-acessibilidade): Verificam se o sistema é acessível para pessoas com deficiência, como visuais, auditivas ou motoras. **Em construção**
+
+- [**Testes Funcionais**](link-para-a-pagina-de-testes-funcionais): Verifica se o software atende aos requisitos funcionais. **Em construção**
+
+- [**Testes Não-Funcionais**](link-para-a-pagina-de-testes-nao-funcionais): Avalia características não funcionais do sistema. **Em construção**
+
+- [**Testes de API**](link-para-a-pagina-de-testes-de-api): Verifica a funcionalidade e a integridade das interfaces de programação de aplicativos. **Em construção**
+
+### Ferramentas e Tecnologias
+
+- [**Guia do Cypress**](link-para-a-pagina-do-cypress): Informações sobre o uso eficaz do Cypress para testes de ponta a ponta. **Em construção**
+
+- [**Introdução ao Selenium**](link-para-a-pagina-do-selenium): Visão geral e recursos para começar a usar o Selenium para automação de testes. **Em construção**
+
+- [**Explorando o Postman**](link-para-a-pagina-do-postman): Guia sobre como utilizar o Postman para automação e testes de APIs RESTful. **Em construção**
+
+- [**Automação Mobile com Appium**](link-para-a-pagina-do-appium): Tutoriais e boas práticas para automação de testes em dispositivos móveis utilizando Appium. **Em construção**
+
+- [**Testes de Carga com K6**](link-para-a-pagina-do-k6): Introdução e estratégias para realizar testes de performance e carga com K6. **Em construção**
+
+### Processos de Qualidade
+
+- [**Estratégias de Teste**](link-para-a-pagina-de-estrategias-de-teste): Dicas para planejar e executar estratégias de teste abrangentes. **Em construção**
+
+- [**Integração Contínua e Entrega Contínua (CI/CD)**](link-para-a-pagina-de-ci-cd): Práticas para implementar pipelines de CI/CD eficientes para garantia de qualidade contínua. **Em construção**
+
+## Contribuições
+
+Esta Wiki é um recurso vivo e está aberta a contribuições de todos. Se você tiver conhecimento ou experiência para compartilhar, sinta-se à vontade para contribuir ou sugerir melhorias.
+
+Vamos trabalhar juntos para promover a excelência na qualidade de software!
 
 ---
 
