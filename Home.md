@@ -10,9 +10,9 @@ Bem-vindo ao portfólio de qualidade de software! Aqui você encontrará as melh
 ---
 
 **Contato:**
-<a href="https://www.linkedin.com/in/anselmotadeu/" target="_blank">
+<a href="https://www.linkedin.com/in/anselmo-santos-0114b5172/" target="_blank">
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/anselmotadeu" target="_blank">
+<a href="https://github.com/anselmotadeu?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/github-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white" />
 </a>
