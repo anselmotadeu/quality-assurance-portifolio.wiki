@@ -50,6 +50,8 @@ O objetivo desta Wiki é fornecer uma fonte centralizada de conhecimento para to
 
 - [**Integração Contínua e Entrega Contínua (CI/CD)**](link-para-a-pagina-de-ci-cd): Práticas para implementar pipelines de CI/CD eficientes para garantia de qualidade contínua. **Em construção**
 
+- [**Nossa atuação na sprint como QA**](link-para-a-pagina-de-atuacao-na-sprint-como-qa): Como a equipe de QA contribui para garantir a qualidade contínua durante as sprints, desde o planejamento até a entrega final. **Em construção**
+
 ## Contribuições
 
 Esta Wiki é um recurso vivo e está aberta a contribuições de todos. Se você tiver conhecimento ou experiência para compartilhar, sinta-se à vontade para contribuir ou sugerir melhorias.
