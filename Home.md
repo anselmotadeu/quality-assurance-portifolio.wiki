@@ -18,19 +18,19 @@ O objetivo desta Wiki é fornecer uma fonte centralizada de conhecimento para to
 
 - [**Testes de Regressão**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-de-Regress%C3%A3o): Testes realizados para garantir que alterações recentes no código não quebraram funcionalidades existentes.
 
-- [**Testes de Desempenho**](link-para-a-pagina-de-testes-de-desempenho): Avaliam o desempenho do sistema em condições específicas, como carga de usuários ou volume de dados e comportamento ao exceder a carga suportada. **Em construção**
+- [**Testes de Desempenho**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-de-Desempenho): Avaliam o desempenho do sistema em condições específicas, como carga de usuários ou volume de dados e comportamento ao exceder a carga suportada.
 
-- [**Testes de Segurança**](link-para-a-pagina-de-testes-de-seguranca): Identificam vulnerabilidades e garantem que o sistema esteja protegido contra ameaças externas. **Em construção**
+- [**Testes de Segurança**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-de-Seguran%C3%A7a): Identificam vulnerabilidades e garantem que o sistema esteja protegido contra ameaças externas.
 
-- [**Testes de Usabilidade**](link-para-a-pagina-de-testes-de-usabilidade): Avaliam a facilidade de uso e a experiência do usuário do sistema. **Em construção**
+- [**Testes de Usabilidade**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-de-Usabilidade): Avaliam a facilidade de uso e a experiência do usuário do sistema.
 
-- [**Testes de Acessibilidade**](link-para-a-pagina-de-testes-de-acessibilidade): Verificam se o sistema é acessível para pessoas com deficiência, como visuais, auditivas ou motoras. **Em construção**
+- [**Testes de Acessibilidade**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-de-Usabilidade): Verificam se o sistema é acessível para pessoas com deficiência, como visuais, auditivas ou motoras.
 
-- [**Testes Funcionais**](link-para-a-pagina-de-testes-funcionais): Verifica se o software atende aos requisitos funcionais. **Em construção**
+- [**Testes Funcionais**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-Funcionais): Verifica se o software atende aos requisitos funcionais.
 
-- [**Testes Não-Funcionais**](link-para-a-pagina-de-testes-nao-funcionais): Avalia características não funcionais do sistema. **Em construção**
+- [**Testes Não-Funcionais**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-N%C3%A3o-Funcionais): Avalia características não funcionais do sistema.
 
-- [**Testes de API**](link-para-a-pagina-de-testes-de-api): Verifica a funcionalidade e a integridade das interfaces de programação de aplicativos. **Em construção**
+- [**Testes de API**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Testes-de-API): Verifica a funcionalidade e a integridade das interfaces de programação de aplicativos.
 
 ### Ferramentas e Tecnologias
 
