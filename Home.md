@@ -34,7 +34,7 @@ O objetivo desta Wiki é fornecer uma fonte centralizada de conhecimento para to
 
 ### Ferramentas e Tecnologias
 
-- [**Guia do Cypress**](link-para-a-pagina-do-cypress): Informações sobre o uso eficaz do Cypress para testes de ponta a ponta. **Em construção**
+- [**Guia do Cypress**](https://github.com/anselmotadeu/quality-assurance-portifolio/wiki/Guia-do-Cypress): Informações sobre o uso eficaz do Cypress para testes de ponta a ponta.
 
 - [**Introdução ao Selenium**](link-para-a-pagina-do-selenium): Visão geral e recursos para começar a usar o Selenium para automação de testes. **Em construção**
 
